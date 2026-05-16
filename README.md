@@ -1,4 +1,14 @@
-## Hi there 👋
+## About Me
+
+Junior QA Automation Engineer with an Embedded Systems background and hands-on experience in:
+
+- Selenium WebDriver & TestNG
+- API Testing with Postman
+- Performance Testing with JMeter
+- Java Automation Frameworks
+- Embedded C & AVR/Tiva-C Projects
+
+Passionate about software quality, automation, debugging, and building reliable systems.
 
 <!--
 **MahmoudEhabMorsy/MahmoudEhabMorsy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
