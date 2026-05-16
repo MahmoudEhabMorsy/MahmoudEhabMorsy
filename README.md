@@ -63,74 +63,69 @@ I transitioned from Embedded Systems into QA Automation while maintaining a stro
 
 ## QA Automation Projects
 
-### 🔹 Guru99 Automation Testing Framework
+### 🔹 Selenium E-Commerce Automation Framework
 
-Automation testing framework built using:
+Automation testing framework built for e-commerce workflow validation using:
 
 * Selenium WebDriver
 * TestNG
+* Java
 * Maven
-* Allure Reports
-* Excel Data-Driven Testing
 * Page Object Model (POM)
+* Data-Driven Testing
+* Allure Reporting
+* Automated checkout and cart validation
+* Reusable automation utilities
 
-### 🔹 Units Assessment Testing Project
+### 🔹 WeatherAPI Testing Project
 
-Comprehensive QA project covering:
+Comprehensive API testing project focused on validating WeatherAPI endpoints using:
 
-* UI Automation Testing
-* API Testing with Postman
-* Load Testing with JMeter
-* Manual Testing & Bug Reporting
+* Postman
+* Automated API validation
+* Response schema verification
+* Dynamic date validation
+* GitHub Actions CI workflow
+* Automated API regression testing
+* Collection-based API testing
 
 ---
 
 ## Embedded Systems Projects
 
-### 🔹 Door Locker Security System
+### 🔹 Safety Support System (ADAS) — Graduation Project
 
-Dual-ECU embedded security system featuring:
+A multidisciplinary automotive safety and IoT-based Advanced Driver Assistance System developed at Ain Shams University.
 
-* UART communication
-* EEPROM password storage
-* LCD & Keypad interfacing
-* DC motor control
-* Security alarm system
+Main functionalities included:
 
-### 🔹 Fan Controller System
+* Tire Burst Early Detection System (TBEDS)
+* Parking Assistance System (PAS)
+* Water Cooling System (WCS)
+* Steering Lock System (SLS)
+* Real-Time IoT Monitoring
+* GPS Tracking
+* Mobile Application Integration
+* Real-Time Sensor Processing
+* Multi-Node Embedded Architecture
+* Vehicle Safety Logic
 
-Smart temperature-based fan control system using:
+### Technologies & Tools
 
-* LM35 temperature sensor
-* PWM motor control
-* ADC interfacing
-* LCD visualization
+* AVR ATmega32
+* Embedded C
+* UART / SPI / I2C
+* PWM & Interrupts
+* ESP01 Wi-Fi Module
+* GPS Module
+* React Native
+* Node.js & Express.js
+* MongoDB
+* Socket.io
+* Bluetooth Communication
+* Ultrasonic & Pressure Sensors
 
-### 🔹 Distance Measuring System
-
-Real-time ultrasonic distance measurement system using:
-
-* HC-SR04 sensor
-* Timer1 ICU
-* LCD display
-* Interrupt-driven measurement
-
-### 🔹 On-Demand Traffic Light Control
-
-Embedded traffic management system featuring:
-
-* Pedestrian request handling
-* External interrupts
-* Timer-based scheduling
-* Finite State Machine (FSM)
-
-### 🔹 AVR Stop Watch System
-
-Real-time stopwatch application demonstrating:
-
-* Timer1 CTC mode
-* Interrupt handling
-* Multiplexed seven-segment displays
+The project combined embedded systems, IoT communication, backend development, and mobile monitoring to improve vehicle safety through intelligent real-time monitoring and automated safety response systems.
 
 ---
 
