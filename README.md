@@ -163,8 +163,8 @@ Always learning, building, and improving.
 
 # 📫 Connect With Me
 
-* LinkedIn: Add your LinkedIn URL here
-* Email: Add your professional email here
+* LinkedIn: [Reach Me Through LinkedIn](https://www.linkedin.com/in/mahmoud-ehab22010/)
+* Email: [Send Me an Email](mailto:mahmoudehab30@gmail.com)
 
 ---
 
